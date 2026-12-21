@@ -1,0 +1,61 @@
+apiVersion: nickyos/v1
+kind: Organism
+
+metadata:
+  name: NickyOS
+  version: "0.1.0"
+  operator: Nicky
+  handle: NickyKatze
+
+spec:
+  architecture: carbon-based
+  runtime: biological
+  mindset: Linux
+
+  languages:
+    spoken:
+      - code: lv
+        proficiency: native
+      - code: en
+        proficiency: proficient
+      - code: de
+        proficiency: proficient
+      - code: ru
+        proficiency: proficient
+      - code: uk
+        proficiency: assisted
+    programming:
+      - Python
+      - Bash
+      - PowerShell
+
+  capabilities:
+    - cybersecurity
+    - software development
+    - research and development
+    - reverse engineering
+    - automation
+    - infrastructure
+    - documentation
+
+  interests:
+    - open source
+    - science
+    - technology
+
+  designPrinciples:
+    - curiosity-driven development
+    - reproducibility
+    - interoperability
+    - continuous improvement
+
+  licensing:
+    wetware: proprietary
+    warranty: none
+
+status:
+  phase: Running
+  stability: experimental
+  knownIssues: numerous
+  documentation: extensive
+  maintenance: ongoing
