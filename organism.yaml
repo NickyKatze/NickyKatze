@@ -3,6 +3,7 @@ kind: Organism
 
 metadata:
   name: NickyOS
+  version: "0.1.0"
   operator: Nicky
   handle: NickyKatze
 
